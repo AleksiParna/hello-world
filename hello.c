@@ -1,6 +1,6 @@
 #include <stdio.h>
+#include "hello.h"
 
-int main() {
+void say_hello() {
     printf("Hello, World!\n");
-    return 0;
 }
