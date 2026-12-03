@@ -3,4 +3,5 @@
 
 void say_hello() {
     printf("Hello, World!\n");
+    printf("Hej världen!");
 }
